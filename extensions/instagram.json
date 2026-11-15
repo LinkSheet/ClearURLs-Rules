@@ -37,12 +37,16 @@
       "valueMatcher": {
         "conditions": [
           {
-            "type": "lemc",
+            "type": "lgtec",
             "length": 16
           },
           {
+            "type": "lltec",
+            "length": 20
+          },
+          {
             "type": "rmc",
-            "regex": "[A-Za-z0-9-_]{14,16}={0,2}"
+            "regex": "[A-Za-z0-9-_]{14,20}={0,2}"
           }
         ]
       }
